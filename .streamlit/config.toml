@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#2b6a6c"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#edf3f3"
+textColor = "#17252a"
+borderColor = "#c5d0d1"
+greenColor = "#2b6a6c"
+redColor = "#cb4f5a"
+orangeColor = "#d06f35"
+baseRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+headingFontSizes = ["44px", "44px", "20px"]
+headingFontWeights = [700, 700, 600]
+
+[theme.sidebar]
+backgroundColor = "#edf3f3"
+secondaryBackgroundColor = "#ffffff"
+headingFontSizes = ["20px", "20px", "20px"]
+headingFontWeights = [600, 600, 600]
